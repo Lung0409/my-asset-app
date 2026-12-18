@@ -1,46 +1,46 @@
 [
   {
     "symbol": "AAPL",
-    "price": 337.11
+    "price": 337.76
   },
   {
     "symbol": "VOO",
-    "price": 669.91
+    "price": 670.7
   },
   {
     "symbol": "TSM",
-    "price": 356.17
+    "price": 355.06
   },
   {
     "symbol": "UUUU",
-    "price": 5.845
+    "price": 5.91
   },
   {
     "symbol": "NTSD",
-    "price": 43.548
+    "price": 43.493
   },
   {
     "symbol": "TSLA",
-    "price": 390.54
+    "price": 393.33
   },
   {
     "symbol": "VTI",
-    "price": 359.55
+    "price": 359.8
   },
   {
     "symbol": "VT",
-    "price": 148.295
+    "price": 148.24
   },
   {
     "symbol": "NVDA",
-    "price": 139.535
+    "price": 141.22
   },
   {
     "symbol": "SPY",
-    "price": 726.565
+    "price": 727.39
   },
   {
     "symbol": "GOOGL",
-    "price": 282.55
+    "price": 282.49
   }
 ]
